@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "ムーミンカフェ 軽井沢 （MOOMIN CAFE）軽井沢 カフェレストラン",
+    "weeklyHours": {
+      "日曜日の営業時間": "10:00-20:00",
+      "月曜日の営業時間": "10:00-20:00",
+      "火曜日の営業時間": "10:00-20:00",
+      "水曜日の営業時間": "10:00-20:00",
+      "木曜日の営業時間": "10:00-20:00",
+      "金曜日の営業時間": "10:00-20:00",
+      "土曜日の営業時間": "10:00-20:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=10458935395623927774"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=10458935395623927774",
+    "https://www.moomin.co.jp/shops/moomincafe/karuizawa",
+    "https://www.karuizawa-psp.jp/shopguide/detail/307",
+    "https://www.karuizawa-psp.jp/time"
+  ],
+  "photoSource": {
+    "folder": "1OzXAH1FuQUGN50GzwXLc4EyrIACWlTBp",
+    "hero": {
+      "driveId": "1LmQRwaxdMwau5BIE8a6PxfKAAQeToRml",
+      "title": "軽井沢カフェレストラン6.png",
+      "width": 1400,
+      "height": 1050
+    },
+    "detail": {
+      "driveId": "1PT1g8ADNoj7L_efrp2Y283f5Gs6TGdRg",
+      "title": "軽井沢カフェレストラン8.png",
+      "width": 1400,
+      "height": 1050
+    }
+  },
+  "omissions": [
+    "通常掲載はGoogle10〜20時。公式施設は季節変動するため施設当日案内の確認を付記。",
+    "Instagramプロフィールの直接取得はwebアクセス制限。店舗のオーナー投稿にあるURLとの一致は確認済み。"
+  ]
+}
